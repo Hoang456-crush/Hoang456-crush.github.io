@@ -1882,7 +1882,7 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .timeline-text { max-width: 700px; }
 
-  button1 {
+  button1, .download-cv-btn {
     --border-radius: 15px;
     --border-width: 3px;
     appearance: none;
@@ -1897,7 +1897,7 @@ textarea.form-input::-webkit-resizer { display: none; }
     z-index: 1;
    }
    
-   button1::after {
+  button1::after, .download-cv-btn::after {
     --m-i: linear-gradient(#000, #000);
     --m-o: content-box, padding-box;
     content: "";
@@ -1929,7 +1929,7 @@ textarea.form-input::-webkit-resizer { display: none; }
     animation-play-state: paused;
    }
    
-   button1:hover::after {
+  button1:hover::after, .download-cv-btn:hover::after {
     animation-play-state: running;
    }
    
@@ -1939,12 +1939,12 @@ textarea.form-input::-webkit-resizer { display: none; }
     }
    }
    
-   button1,
-   button1::after {
+  button1, .download-cv-btn,
+  button1::after, .download-cv-btn::after {
     box-sizing: border-box;
    }
    
-   button1:active {
+  button1:active, .download-cv-btn:active {
     --border-width: 5px;
    }
 
